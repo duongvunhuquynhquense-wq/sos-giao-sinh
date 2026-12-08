@@ -43,7 +43,7 @@ const CARDS = [
       "quy kết học sinh chống đối"
     ],
     "openQuestion": "Nếu em tiếp tục nói “Cô không công bằng” trước lớp, bạn sẽ đáp một câu gì để hạ nhiệt?",
-    "image": "images/QL01.png",
+    "image": "QL01.png",
     "source": "Cần đối chiếu giáo trình nghiệp vụ sư phạm, nội quy trường và ý kiến giảng viên",
     "status": "Bản biên tập – cần rà soát nghiệp vụ trước khi phát hành"
   },
@@ -91,7 +91,7 @@ const CARDS = [
       "thu giữ ngoài quy định"
     ],
     "openQuestion": "Nếu lớp thường xuyên cần tra cứu thuật ngữ, bạn sẽ thay đổi quy định sử dụng thiết bị ra sao?",
-    "image": "images/QL02.png",
+    "image": "QL02.png",
     "source": "Cần đối chiếu giáo trình nghiệp vụ sư phạm, nội quy trường và ý kiến giảng viên",
     "status": "Bản biên tập – cần rà soát nghiệp vụ trước khi phát hành"
   },
@@ -139,7 +139,7 @@ const CARDS = [
       "hủy hoạt động quá sớm"
     ],
     "openQuestion": "Nếu sau hai phút vẫn có nhóm chưa bắt đầu, bạn sẽ hỗ trợ nhóm đó bằng cách nào?",
-    "image": "images/QL03.png",
+    "image": "QL03.png",
     "source": "Cần đối chiếu giáo trình nghiệp vụ sư phạm, nội quy trường và ý kiến giảng viên",
     "status": "Bản biên tập – cần rà soát nghiệp vụ trước khi phát hành"
   },
@@ -187,7 +187,7 @@ const CARDS = [
       "tự ý đặt hình phạt"
     ],
     "openQuestion": "Nếu nội quy không cho làm bù thời gian, bạn sẽ giải thích quyết định với học sinh thế nào?",
-    "image": "images/QL04.png",
+    "image": "QL04.png",
     "source": "Cần đối chiếu giáo trình nghiệp vụ sư phạm, nội quy trường và ý kiến giảng viên",
     "status": "Bản biên tập – cần rà soát nghiệp vụ trước khi phát hành"
   },
@@ -235,7 +235,7 @@ const CARDS = [
       "chê câu hỏi"
     ],
     "openQuestion": "Nếu học sinh hỏi lại “Vậy cô cũng không biết ạ?”, bạn sẽ trả lời thế nào?",
-    "image": "images/DH01.png",
+    "image": "DH01.png",
     "source": "Cần đối chiếu giáo trình nghiệp vụ sư phạm, nội quy trường và ý kiến giảng viên",
     "status": "Bản biên tập – cần rà soát nghiệp vụ trước khi phát hành"
   },
@@ -283,7 +283,7 @@ const CARDS = [
       "đổ lỗi học sinh"
     ],
     "openQuestion": "Nếu sau lần giải thích thứ hai vẫn còn một phần ba lớp trả lời sai, bạn sẽ làm gì tiếp?",
-    "image": "images/DH02.png",
+    "image": "DH02.png",
     "source": "Cần đối chiếu giáo trình nghiệp vụ sư phạm, nội quy trường và ý kiến giảng viên",
     "status": "Bản biên tập – cần rà soát nghiệp vụ trước khi phát hành"
   },
@@ -331,7 +331,7 @@ const CARDS = [
       "chỉ khen người làm nhanh"
     ],
     "openQuestion": "Nếu một bạn vẫn im lặng vì sợ nói sai, bạn sẽ giao nhiệm vụ vừa sức nào cho em?",
-    "image": "images/DH03.png",
+    "image": "DH03.png",
     "source": "Cần đối chiếu giáo trình nghiệp vụ sư phạm, nội quy trường và ý kiến giảng viên",
     "status": "Bản biên tập – cần rà soát nghiệp vụ trước khi phát hành"
   },
@@ -379,7 +379,7 @@ const CARDS = [
       "thưởng điểm theo cảm tính"
     ],
     "openQuestion": "Nếu hai cách giải thích đều có căn cứ nhưng khác nhau về trọng tâm, bạn sẽ chấm thế nào?",
-    "image": "images/DH04.png",
+    "image": "DH04.png",
     "source": "Cần đối chiếu giáo trình nghiệp vụ sư phạm, nội quy trường và ý kiến giảng viên",
     "status": "Bản biên tập – cần rà soát nghiệp vụ trước khi phát hành"
   },
@@ -427,7 +427,7 @@ const CARDS = [
       "ép trả lời ngay"
     ],
     "openQuestion": "Nếu em nói “Em không muốn phát biểu nữa”, bạn sẽ đáp thế nào để không gây áp lực?",
-    "image": "images/UX01.png",
+    "image": "UX01.png",
     "source": "Cần đối chiếu giáo trình nghiệp vụ sư phạm, nội quy trường và ý kiến giảng viên",
     "status": "Bản biên tập – cần rà soát nghiệp vụ trước khi phát hành"
   },
@@ -475,7 +475,7 @@ const CARDS = [
       "trả đũa học sinh"
     ],
     "openQuestion": "Nếu kiểm tra xong thấy bạn ấy nói đúng, bạn sẽ sửa sai trước lớp như thế nào?",
-    "image": "images/UX02.png",
+    "image": "UX02.png",
     "source": "Cần đối chiếu giáo trình nghiệp vụ sư phạm, nội quy trường và ý kiến giảng viên",
     "status": "Bản biên tập – cần rà soát nghiệp vụ trước khi phát hành"
   },
@@ -523,7 +523,7 @@ const CARDS = [
       "để chen ngang kéo dài"
     ],
     "openQuestion": "Nếu em tiếp tục chen ngang sau khi đã thống nhất quy tắc, bạn sẽ điều chỉnh gì?",
-    "image": "images/UX03.png",
+    "image": "UX03.png",
     "source": "Cần đối chiếu giáo trình nghiệp vụ sư phạm, nội quy trường và ý kiến giảng viên",
     "status": "Bản biên tập – cần rà soát nghiệp vụ trước khi phát hành"
   },
@@ -571,7 +571,7 @@ const CARDS = [
       "hứa bí mật tuyệt đối"
     ],
     "openQuestion": "Nếu hôm sau xuất hiện dấu hiệu em không an toàn, bạn sẽ liên hệ ai và chia sẻ thông tin đến mức nào?",
-    "image": "images/UX04.png",
+    "image": "UX04.png",
     "source": "Cần đối chiếu giáo trình nghiệp vụ sư phạm, nội quy trường và ý kiến giảng viên",
     "status": "Bản biên tập – cần rà soát nghiệp vụ trước khi phát hành"
   }
