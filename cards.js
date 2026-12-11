@@ -1,3 +1,4 @@
+// Du lieu chinh thuc tu bang Excel V2 (2).
 const CARDS = [
   {
     "id": "QL01",
@@ -11,41 +12,42 @@ const CARDS = [
     ],
     "options": [
       {
-        "text": "Dừng bài một phút, mời em giải thích lý do trước lớp rồi thống nhất lại quy tắc chung.",
-        "explanation": "Làm rõ sự việc ngay, nhưng dễ kéo cả lớp vào tranh luận và làm em mất thể diện."
+        "text": "Tạm dừng khoảng một phút, mời học sinh nói ngắn gọn mục đích trao đổi trước lớp, rồi nhắc lại quy tắc phát biểu.",
+        "explanation": "Tạo cơ hội giải thích ngay, nhưng dễ khiến học sinh phải tự bảo vệ mình trước lớp và kéo dài tranh luận."
       },
       {
-        "text": "Ghi nhận việc em có thể đang hỏi bài, yêu cầu tạm dừng trao đổi; tiếp tục giảng và kiểm tra riêng sau phần hướng dẫn.",
-        "explanation": "Giữ nhịp tiết học, xử lý hành vi trước mắt và vẫn dành cơ hội xác minh nhu cầu học tập."
+        "text": "Ghi nhận khả năng em đang hỏi bài, đề nghị hai em tạm dừng trao đổi; tiếp tục hướng dẫn và kiểm tra nhu cầu riêng ngay sau phần này.",
+        "explanation": "Duy trì nhịp học, không quy kết động cơ và có thời điểm xác minh rõ ràng."
       },
       {
-        "text": "Cho hai em thêm một phút trao đổi vì có thể đang hỗ trợ nhau, sau đó nhắc cả lớp tập trung.",
-        "explanation": "Tôn trọng nhu cầu hỏi bài nhưng tạo ngoại lệ chưa kiểm chứng, có thể khiến lớp hiểu sai quy tắc."
+        "text": "Cho hai em trao đổi thêm một phút với điều kiện ghi lại câu hỏi, rồi mời một em nêu thắc mắc ở phần hỏi đáp.",
+        "explanation": "Khuyến khích hỏi bài, nhưng cho phép ngoại lệ trước khi xác minh có thể làm quy tắc mất nhất quán."
       }
     ],
     "best": 1,
     "steps": [
-      "Đến gần, nhắc: “Hai em tạm dừng trao đổi và theo dõi phần này nhé”.",
-      "Nếu em phản ứng, ghi nhận: “Cô sẽ hỗ trợ câu hỏi của em sau phần hướng dẫn”.",
-      "Tiếp tục dạy; sau giờ hỏi riêng điều em chưa hiểu.",
-      "Nếu tái diễn, thống nhất cách hỏi bài và theo dõi."
+      "Đến gần và nói nhỏ: “Hai em tạm dừng trao đổi để theo dõi phần này nhé”.",
+      "Nếu em phản ứng, đáp: “Cô hiểu em có thể đang hỏi bài; lát nữa cô sẽ nghe câu hỏi của em”.",
+      "Tiếp tục hướng dẫn; đến phần hỏi đáp, chủ động kiểm tra em cần giải thích điều gì.",
+      "Nếu tái diễn, trao đổi riêng để thống nhất cách xin hỗ trợ mà không làm gián đoạn lớp."
     ],
     "principles": [
       "Kỷ luật tích cực",
       "Tôn trọng nhân cách người học"
     ],
     "do": [
-      "Nhắc hành vi cụ thể",
-      "cho cơ hội giải thích"
+      "Nhắc hành vi, không quy kết",
+      "hẹn thời điểm nghe học sinh"
     ],
     "avoid": [
-      "Tranh cãi trước lớp",
-      "quy kết học sinh chống đối"
+      "Tranh luận để thắng trước lớp",
+      "suy đoán học sinh cố tình chống đối"
     ],
     "openQuestion": "Nếu em tiếp tục nói “Cô không công bằng” trước lớp, bạn sẽ đáp một câu gì để hạ nhiệt?",
-    "image": "QL01.png",
-    "source": "Cần đối chiếu giáo trình nghiệp vụ sư phạm, nội quy trường và ý kiến giảng viên",
-    "status": "Bản biên tập – cần rà soát nghiệp vụ trước khi phát hành"
+    "why": "Giữ nhịp học, không suy đoán ý định học sinh và có bước xác minh sau phần hướng dẫn.",
+    "limit": "Nếu học sinh cần trợ giúp khẩn cấp về bài, giáo viên có thể hỗ trợ ngắn ngay lúc đó.",
+    "example": "“Cô ghi nhận em đang hỏi bài; hai em theo dõi phần này, cô sẽ nghe câu hỏi ngay sau đó.”",
+    "image": "images/QL01.png"
   },
   {
     "id": "QL02",
@@ -59,41 +61,42 @@ const CARDS = [
     ],
     "options": [
       {
-        "text": "Yêu cầu em cất điện thoại, giải thích lại thuật ngữ cho cả lớp và nhắc quy tắc xin phép dùng thiết bị.",
-        "explanation": "Giữ quy tắc thống nhất, đồng thời giải quyết nhu cầu học tập có thể có thật; cần xác minh thêm nếu nghi ngờ vi phạm."
+        "text": "Đề nghị em cất điện thoại, hỏi nhanh thuật ngữ cần tra và giải thích cho cả lớp; nhắc quy tắc xin phép sử dụng thiết bị.",
+        "explanation": "Giải quyết nhu cầu học tập có thể có thật mà vẫn áp dụng quy tắc chung."
       },
       {
-        "text": "Cho em tiếp tục tra cứu trong hai phút, sau đó hỏi cả lớp có cần hỗ trợ tương tự không.",
-        "explanation": "Có vẻ linh hoạt nhưng cho phép sử dụng thiết bị khi chưa thống nhất, khó bảo đảm công bằng."
+        "text": "Cho em tra cứu thêm hai phút dưới sự quan sát, rồi đề nghị cả lớp thống nhất cách dùng thiết bị trong những bài sau.",
+        "explanation": "Linh hoạt và hỗ trợ học sinh, nhưng tạo ngoại lệ tức thời khi lớp chưa thống nhất."
       },
       {
-        "text": "Tạm giữ điện thoại đến cuối giờ theo nội quy, sau đó giải thích riêng lý do xử lý.",
-        "explanation": "Có thể phù hợp nếu nội quy cho phép và đã xác minh vi phạm, nhưng áp dụng ngay dễ quá mức."
+        "text": "Yêu cầu em đặt điện thoại lên bàn giáo viên đến hết giờ nếu nội quy cho phép, sau đó trao đổi riêng về mục đích sử dụng.",
+        "explanation": "Có thể phù hợp khi nội quy quy định rõ, nhưng không nên tự ý thu giữ hoặc kiểm tra dữ liệu riêng tư."
       }
     ],
     "best": 0,
     "steps": [
-      "Tiếp cận kín đáo, hỏi mục đích sử dụng.",
-      "Nhắc quy định và yêu cầu khóa, cất điện thoại.",
-      "Nếu cần tra cứu, chỉ cách xin phép hoặc dùng tài liệu thay thế.",
-      "Nếu lặp lại, ghi nhận và xử lý theo nội quy."
+      "Tiếp cận kín đáo: “Em đang cần tra thuật ngữ nào?”.",
+      "Yêu cầu tạm cất điện thoại vì chưa có quy định cho phép sử dụng trong hoạt động này.",
+      "Giải thích thuật ngữ cho cả lớp và chỉ cách xin phép tra cứu hoặc dùng tài liệu thay thế.",
+      "Sau giờ, làm rõ nhu cầu và thống nhất quy tắc sử dụng thiết bị cho lần sau."
     ],
     "principles": [
       "Công bằng trong quản lý lớp",
       "Bảo vệ quyền riêng tư"
     ],
     "do": [
-      "Nêu quy tắc rõ",
-      "kiểm tra nhu cầu học tập"
+      "Hỏi thuật ngữ cần tra",
+      "công bố quy tắc thiết bị"
     ],
     "avoid": [
-      "Tự ý xem tin nhắn",
-      "thu giữ ngoài quy định"
+      "Tự ý mở dữ liệu điện thoại",
+      "thu giữ trái nội quy"
     ],
     "openQuestion": "Nếu lớp thường xuyên cần tra cứu thuật ngữ, bạn sẽ thay đổi quy định sử dụng thiết bị ra sao?",
-    "image": "QL02.png",
-    "source": "Cần đối chiếu giáo trình nghiệp vụ sư phạm, nội quy trường và ý kiến giảng viên",
-    "status": "Bản biên tập – cần rà soát nghiệp vụ trước khi phát hành"
+    "why": "Bảo đảm quy tắc chung đồng thời đáp ứng nhu cầu giải thích thuật ngữ của nhiều học sinh.",
+    "limit": "Phải kiểm tra nội quy cụ thể; không tự ý giữ hay xem điện thoại.",
+    "example": "“Em cất điện thoại giúp cô. Thuật ngữ nào khiến em khó hiểu để cô giải thích cho lớp?”",
+    "image": "images/QL02.png"
   },
   {
     "id": "QL03",
@@ -107,41 +110,42 @@ const CARDS = [
     ],
     "options": [
       {
-        "text": "Dùng tín hiệu tập trung, giao vai trò và sản phẩm cụ thể, rút ngắn thời gian thảo luận còn lại.",
-        "explanation": "Tác động vào nguyên nhân tổ chức thiếu rõ ràng, vẫn giữ mục tiêu hợp tác trong thời gian còn lại."
+        "text": "Dùng tín hiệu tập trung, nhắc sản phẩm cần nộp và thời gian còn lại; phân vai nhanh rồi cho nhóm tiếp tục.",
+        "explanation": "Khôi phục trật tự và giải quyết trực tiếp tình trạng chưa rõ nhiệm vụ, giữ mục tiêu hợp tác."
       },
       {
-        "text": "Dừng hoạt động nhóm, chuyển sang hỏi đáp cả lớp để chắc chắn hoàn thành nội dung.",
-        "explanation": "Giúp kiểm soát thời gian nhưng từ bỏ mục tiêu luyện hợp tác dù chưa thử điều chỉnh cách tổ chức."
+        "text": "Tạm dừng nhóm trong hai phút để giáo viên làm mẫu cách phân vai, sau đó cho nhóm tiếp tục với nhiệm vụ rút gọn.",
+        "explanation": "Hữu ích khi nhiều nhóm chưa hiểu cách phân vai, nhưng chiếm thêm thời gian làm việc."
       },
       {
-        "text": "Yêu cầu nhóm trưởng tự ổn định nhóm, giáo viên chỉ hỗ trợ những nhóm giơ tay cần giúp.",
-        "explanation": "Khuyến khích tự quản nhưng nhóm đang lúng túng có thể tiếp tục chậm nếu không có chỉ dẫn chung."
+        "text": "Đề nghị nhóm trưởng tự phân vai trong một phút, giáo viên đến hỗ trợ nhóm chưa khởi động thay vì nhắc chung.",
+        "explanation": "Tăng tự chủ, nhưng nhóm đang lúng túng có thể cần chỉ dẫn chung trước khi tự quản."
       }
     ],
     "best": 0,
     "steps": [
-      "Dùng tín hiệu tập trung đã quy ước.",
-      "Nêu lại đầu ra và thời gian bằng hai câu ngắn.",
-      "Giao vai trò điều phối, ghi chép, trình bày.",
-      "Sau một phút, kiểm tra nhóm đã bắt đầu chưa."
+      "Ra tín hiệu tập trung đã quy ước và đợi lớp phản hồi.",
+      "Nêu sản phẩm cần có và thời gian còn lại bằng hai câu ngắn.",
+      "Giao vai điều phối, ghi chép, báo cáo; yêu cầu mỗi nhóm xác nhận người phụ trách.",
+      "Sau một phút kiểm tra nhóm chưa bắt đầu và hỗ trợ bằng nhiệm vụ nhỏ đầu tiên."
     ],
     "principles": [
       "Tổ chức hoạt động học tập rõ mục tiêu",
       "Quản lý lớp học tích cực"
     ],
     "do": [
-      "Chỉ dẫn ngắn",
-      "giao vai và thời hạn"
+      "Nêu đầu ra và thời gian",
+      "kiểm tra nhóm chưa bắt đầu"
     ],
     "avoid": [
-      "Chỉ trách học sinh",
-      "hủy hoạt động quá sớm"
+      "Chỉ trách học sinh ồn",
+      "hủy hoạt động ngay"
     ],
     "openQuestion": "Nếu sau hai phút vẫn có nhóm chưa bắt đầu, bạn sẽ hỗ trợ nhóm đó bằng cách nào?",
-    "image": "QL03.png",
-    "source": "Cần đối chiếu giáo trình nghiệp vụ sư phạm, nội quy trường và ý kiến giảng viên",
-    "status": "Bản biên tập – cần rà soát nghiệp vụ trước khi phát hành"
+    "why": "Giải quyết sự thiếu rõ ràng về vai trò và đầu ra thay vì chỉ yêu cầu lớp im lặng.",
+    "limit": "Nếu mất an toàn khi di chuyển bàn ghế, ưu tiên ổn định an toàn trước.",
+    "example": "“Mỗi nhóm cần một ý kiến chung; một bạn ghi, một bạn trình bày, còn tám phút.”",
+    "image": "images/QL03.png"
   },
   {
     "id": "QL04",
@@ -155,41 +159,42 @@ const CARDS = [
     ],
     "options": [
       {
-        "text": "Cho em vào yên lặng, ghi nhận thời điểm đến và áp dụng quy định kiểm tra; hỏi rõ nguyên nhân sau giờ.",
-        "explanation": "Ít gián đoạn, chưa kết luận lỗi và bảo đảm quy trình; cách tính thời gian phải theo quy định thực tế."
+        "text": "Cho em vào lớp yên lặng, ghi nhận thời điểm đến và áp dụng quy định kiểm tra hiện hành; hỏi riêng lý do sau giờ.",
+        "explanation": "Ít gián đoạn, không kết luận khi chưa xác minh và tuân thủ quy trình."
       },
       {
-        "text": "Cho em làm bù đủ 15 phút ngay sau khi các bạn nộp bài để bảo đảm cơ hội như nhau.",
-        "explanation": "Có thiện chí công bằng nhưng chưa chắc phù hợp lịch học và quy chế kiểm tra của trường."
+        "text": "Cho em vào làm bài và đề xuất thời gian bù sau giờ nếu lịch học và quy định của trường cho phép.",
+        "explanation": "Hướng đến cơ hội công bằng nhưng chỉ khả thi khi được quy chế và lịch học cho phép."
       },
       {
-        "text": "Mời em đợi ngoài cửa vài phút để lớp ổn định rồi giải quyết việc kiểm tra.",
-        "explanation": "Tránh làm phiền lớp trước mắt nhưng có thể khiến học sinh mất thêm thời gian làm bài không cần thiết."
+        "text": "Mời em chờ ở vị trí gần cửa trong khi giáo viên ổn định lớp, sau đó nhanh chóng xác nhận điều kiện dự kiểm tra.",
+        "explanation": "Tránh làm phiền tức thời nhưng có nguy cơ làm học sinh mất thêm thời gian không cần thiết."
       }
     ],
     "best": 0,
     "steps": [
-      "Hướng dẫn em vào vị trí yên lặng.",
-      "Áp dụng quy định kiểm tra đối với người đến muộn.",
-      "Sau bài kiểm tra, hỏi riêng nguyên nhân.",
-      "Nếu tái diễn, phối hợp giáo viên chủ nhiệm để hỗ trợ."
+      "Ra hiệu cho học sinh vào chỗ để không làm gián đoạn lớp.",
+      "Ghi nhận giờ đến và giải thích ngắn quy định áp dụng cho người đến muộn.",
+      "Sau kiểm tra, hỏi riêng về việc xe hỏng và khả năng cần hỗ trợ.",
+      "Nếu cần điều chỉnh cách đánh giá, xin ý kiến người có thẩm quyền theo quy chế trường."
     ],
     "principles": [
       "Công bằng và nhất quán",
       "Tôn trọng hoàn cảnh cá nhân"
     ],
     "do": [
-      "Giữ kín lý do cá nhân",
-      "áp dụng quy định"
+      "Ghi nhận giờ đến",
+      "trao đổi lý do riêng"
     ],
     "avoid": [
-      "Bêu tên",
-      "tự ý đặt hình phạt"
+      "Công khai lý do cá nhân",
+      "tự đặt hình phạt"
     ],
     "openQuestion": "Nếu nội quy không cho làm bù thời gian, bạn sẽ giải thích quyết định với học sinh thế nào?",
-    "image": "QL04.png",
-    "source": "Cần đối chiếu giáo trình nghiệp vụ sư phạm, nội quy trường và ý kiến giảng viên",
-    "status": "Bản biên tập – cần rà soát nghiệp vụ trước khi phát hành"
+    "why": "Không làm gián đoạn cả lớp và không suy đoán nguyên nhân đến muộn.",
+    "limit": "Thời gian làm bù, điều kiện dự kiểm tra phải theo quy chế hiện hành.",
+    "example": "“Em vào chỗ và bắt đầu làm bài; sau giờ cô sẽ trao đổi về việc đến muộn.”",
+    "image": "images/QL04.png"
   },
   {
     "id": "DH01",
@@ -203,41 +208,42 @@ const CARDS = [
     ],
     "options": [
       {
-        "text": "Nêu giả thuyết có điều kiện, mời lớp suy luận rồi cùng kiểm tra tài liệu sau giờ.",
-        "explanation": "Khuyến khích tư duy nhưng dễ khiến giả thuyết bị hiểu nhầm thành kiến thức đã xác nhận nếu không kiểm soát tốt."
+        "text": "Nêu một giả thuyết có điều kiện, yêu cầu học sinh ghi lại và cùng đối chiếu tài liệu sau tiết học.",
+        "explanation": "Khuyến khích tư duy giả thuyết, nhưng dễ khiến giả thuyết bị nhớ nhầm thành kết luận."
       },
       {
-        "text": "Ghi nhận câu hỏi, nói rõ phần chưa chắc chắn, hẹn trả lời bằng nguồn đáng tin cậy và quay lại nhiệm vụ chính.",
-        "explanation": "Minh bạch giới hạn kiến thức, giữ mạch bài và cam kết kiểm chứng; cần thực hiện lời hẹn."
+        "text": "Cảm ơn câu hỏi, nêu rõ phần chưa chắc chắn, ghi lại để kiểm chứng bằng nguồn tin cậy và hẹn phản hồi cụ thể.",
+        "explanation": "Trung thực về giới hạn kiến thức, giữ nhịp bài và cam kết kiểm chứng có thời hạn."
       },
       {
-        "text": "Dành năm phút tra cứu nhanh trên điện thoại ngay trước lớp để trả lời đầy đủ.",
-        "explanation": "Có tinh thần kiểm chứng nhưng dễ làm gián đoạn và nguồn tra cứu nhanh có thể chưa đủ tin cậy."
+        "text": "Dành ba phút cho cả lớp tìm nguồn nhanh trên thiết bị nếu được phép, rồi quay lại bài khi chưa có kết luận chắc chắn.",
+        "explanation": "Tạo cơ hội tra cứu tại chỗ nhưng phụ thuộc thiết bị, chất lượng nguồn và thời gian còn lại."
       }
     ],
     "best": 1,
     "steps": [
-      "Ghi nhận giá trị của câu hỏi.",
-      "Nêu điều đã biết và điều cần kiểm chứng.",
-      "Ghi lại câu hỏi, hẹn thời điểm phản hồi.",
-      "Tra cứu nguồn tin cậy và trả lời đúng hẹn."
+      "Ghi nhận: “Câu hỏi này rất đáng tìm hiểu”.",
+      "Phân biệt điều đã biết với điều chưa thể khẳng định; không đoán thành đáp án chắc chắn.",
+      "Ghi lại câu hỏi, nguồn dự định kiểm tra và thời điểm trả lời.",
+      "Kiểm chứng bằng tài liệu phù hợp; phản hồi đúng hẹn và sửa công khai nếu trước đó đã nói sai."
     ],
     "principles": [
       "Trung thực khoa học",
       "Khuyến khích tư duy phản biện"
     ],
     "do": [
-      "Ghi câu hỏi",
-      "kiểm chứng nguồn"
+      "Thừa nhận phần chưa biết",
+      "hẹn và thực hiện kiểm chứng"
     ],
     "avoid": [
-      "Bịa đáp án",
-      "chê câu hỏi"
+      "Bịa câu trả lời",
+      "chế giễu câu hỏi"
     ],
     "openQuestion": "Nếu học sinh hỏi lại “Vậy cô cũng không biết ạ?”, bạn sẽ trả lời thế nào?",
-    "image": "DH01.png",
-    "source": "Cần đối chiếu giáo trình nghiệp vụ sư phạm, nội quy trường và ý kiến giảng viên",
-    "status": "Bản biên tập – cần rà soát nghiệp vụ trước khi phát hành"
+    "why": "Trung thực về giới hạn kiến thức và tạo cam kết kiểm chứng có thể thực hiện.",
+    "limit": "Nếu câu hỏi ảnh hưởng trực tiếp tới an toàn, cần xác minh ngay thay vì trì hoãn.",
+    "example": "“Phần này cô chưa có nguồn đủ chắc; cô sẽ kiểm tra và trả lời vào tiết sau.”",
+    "image": "images/DH01.png"
   },
   {
     "id": "DH02",
@@ -251,41 +257,42 @@ const CARDS = [
     ],
     "options": [
       {
-        "text": "Giao một ví dụ tương tự về nhà, chuyển sang nội dung mới để bảo đảm tiến độ.",
-        "explanation": "Giữ kế hoạch nhưng có nguy cơ xây kiến thức mới trên hiểu nhầm chưa được giải quyết."
+        "text": "Cho học sinh làm một ví dụ vận dụng nhanh để xem lỗi có lặp lại, rồi chuyển bài và giao phần ôn tập ở nhà.",
+        "explanation": "Bảo đảm tiến độ và có thêm bài tập, nhưng có thể để hiểu nhầm kéo dài."
       },
       {
-        "text": "Cho học sinh trao đổi cặp đôi về đáp án sai, sau đó mời một nhóm giải thích trước lớp.",
-        "explanation": "Kích hoạt học sinh tự giải thích; nếu cả lớp cùng hiểu sai thì trao đổi cặp đôi có thể củng cố lỗi."
+        "text": "Cho học sinh thảo luận cặp đôi về đáp án sai, yêu cầu nêu căn cứ, rồi giáo viên chốt lại bằng một ví dụ phản chứng.",
+        "explanation": "Kích hoạt giải thích từ học sinh; hiệu quả hơn nếu giáo viên kiểm chứng, tránh lan truyền lỗi chung."
       },
       {
-        "text": "Xác định điểm hiểu nhầm chung, đổi ví dụ minh họa và kiểm tra lại bằng một câu hỏi ngắn.",
-        "explanation": "Dựa trên bằng chứng kiểm tra để điều chỉnh ngay, sau đó kiểm chứng lại mức hiểu bài."
+        "text": "Chỉ ra điểm hiểu nhầm qua phiếu kiểm tra, đổi cách minh họa và kiểm tra lại ngay bằng một câu hỏi ngắn.",
+        "explanation": "Dựa vào bằng chứng và kiểm tra lại ngay, phù hợp khi hơn nửa lớp cùng mắc lỗi."
       }
     ],
     "best": 2,
     "steps": [
-      "Đặt một câu hỏi chẩn đoán lỗi chung.",
-      "Giải thích lại bằng ví dụ gần gũi hoặc sơ đồ.",
-      "Cho học sinh thử một câu tương tự.",
-      "Dựa vào kết quả để quyết định chuyển bài hay bổ sung."
+      "Nêu kết quả kiểm tra ẩn danh: “Nhiều bạn đang nhầm ở điểm này”.",
+      "Dùng ví dụ đối chiếu hoặc sơ đồ để làm rõ ranh giới của khái niệm.",
+      "Cho từng học sinh trả lời một câu kiểm tra mới, không chỉ hỏi “đã hiểu chưa”.",
+      "Nếu lỗi còn phổ biến, dành thêm thời gian hoặc điều chỉnh hoạt động tiếp theo."
     ],
     "principles": [
       "Đánh giá thường xuyên vì sự tiến bộ",
       "Điều chỉnh dạy học theo phản hồi"
     ],
     "do": [
-      "Kiểm tra mức hiểu bằng câu cụ thể",
-      "đổi cách giải thích"
+      "Dùng câu hỏi chẩn đoán",
+      "kiểm tra lại sau giải thích"
     ],
     "avoid": [
       "Coi im lặng là hiểu",
       "đổ lỗi học sinh"
     ],
     "openQuestion": "Nếu sau lần giải thích thứ hai vẫn còn một phần ba lớp trả lời sai, bạn sẽ làm gì tiếp?",
-    "image": "DH02.png",
-    "source": "Cần đối chiếu giáo trình nghiệp vụ sư phạm, nội quy trường và ý kiến giảng viên",
-    "status": "Bản biên tập – cần rà soát nghiệp vụ trước khi phát hành"
+    "why": "Có bằng chứng hơn nửa lớp hiểu sai, nên phải sửa hiểu nhầm và kiểm tra lại ngay.",
+    "limit": "Nếu sai sót bắt nguồn từ đề hoặc cách giảng, giáo viên cần thừa nhận và điều chỉnh.",
+    "example": "“Nhiều bạn đang nhầm điểm này. Mình thử đối chiếu hai ví dụ và trả lời lại nhé.”",
+    "image": "images/DH02.png"
   },
   {
     "id": "DH03",
@@ -299,41 +306,42 @@ const CARDS = [
     ],
     "options": [
       {
-        "text": "Ghi nhận sản phẩm, yêu cầu nhóm phân vai rõ hơn ở hoạt động tiếp theo.",
-        "explanation": "Ít gián đoạn và tạo kế hoạch cải thiện, nhưng bỏ lỡ cơ hội tham gia của các bạn ngay lúc này."
+        "text": "Ghi nhận sản phẩm đã hoàn thành, yêu cầu mỗi thành viên tự giải thích phần mình hiểu và điều chỉnh phân vai từ hoạt động sau.",
+        "explanation": "Không gián đoạn nhưng bỏ lỡ cơ hội tham gia ngay trong hoạt động này."
       },
       {
-        "text": "Dừng ngắn, chia lại nhiệm vụ nhỏ và mời từng thành viên giải thích một phần trước khi nộp.",
-        "explanation": "Điều chỉnh cơ chế tham gia trong hoạt động hiện tại và kiểm tra trách nhiệm cá nhân."
+        "text": "Dừng ngắn để chia nhiệm vụ còn lại thành phần nhỏ, giao rõ vai và mời từng thành viên giải thích trước khi nộp.",
+        "explanation": "Điều chỉnh cơ chế hợp tác tức thời và kiểm tra trách nhiệm cá nhân."
       },
       {
-        "text": "Để học sinh làm nhanh phụ trách phần khó, giao ba bạn còn lại trình bày kết quả cuối giờ.",
-        "explanation": "Có phân vai nhưng vẫn có thể duy trì sự phụ thuộc vào một người trong khâu lập luận."
+        "text": "Giữ người làm nhanh ở vai trò tổng hợp, giao ba bạn còn lại kiểm tra bằng chứng và phản biện kết quả ngay trong nhóm.",
+        "explanation": "Khai thác thế mạnh từng người, nhưng dễ duy trì vai trò áp đảo nếu ba bạn chỉ kiểm tra hình thức."
       }
     ],
     "best": 1,
     "steps": [
-      "Quan sát ai đang làm gì, không suy đoán động cơ.",
-      "Giao vai trò và phần việc phù hợp từng người.",
-      "Đặt thời hạn và sản phẩm nhỏ cho mỗi vai.",
-      "Mời các thành viên giải thích phần mình phụ trách."
+      "Quan sát sản phẩm và hỏi từng người đang đảm nhiệm phần nào.",
+      "Chia phần còn lại thành nhiệm vụ nhỏ vừa sức, tránh giao việc hình thức.",
+      "Ấn định vài phút và yêu cầu mỗi thành viên tạo một đóng góp nhìn thấy được.",
+      "Mời từng người giải thích đóng góp; sau hoạt động phản hồi về cách hợp tác."
     ],
     "principles": [
       "Học tập hợp tác",
       "Bảo đảm cơ hội tham gia"
     ],
     "do": [
-      "Phân vai linh hoạt",
-      "kiểm tra từng thành viên"
+      "Phân vai nhỏ",
+      "kiểm tra đóng góp từng người"
     ],
     "avoid": [
-      "Đánh đồng ít nói với lười",
+      "Đồng nhất ít nói với lười",
       "chỉ khen người làm nhanh"
     ],
     "openQuestion": "Nếu một bạn vẫn im lặng vì sợ nói sai, bạn sẽ giao nhiệm vụ vừa sức nào cho em?",
-    "image": "DH03.png",
-    "source": "Cần đối chiếu giáo trình nghiệp vụ sư phạm, nội quy trường và ý kiến giảng viên",
-    "status": "Bản biên tập – cần rà soát nghiệp vụ trước khi phát hành"
+    "why": "Điều chỉnh mức tham gia của từng thành viên ngay trong hoạt động hiện tại.",
+    "limit": "Không giả định người ít nói là lười; cần hỏi và giao việc vừa sức.",
+    "example": "“Mỗi bạn phụ trách một ý; trước khi nộp, từng bạn giải thích phần của mình.”",
+    "image": "images/DH03.png"
   },
   {
     "id": "DH04",
@@ -347,41 +355,42 @@ const CARDS = [
     ],
     "options": [
       {
-        "text": "Ghi nhận cách hiểu mới và tạm cho điểm, sau giờ đối chiếu tiêu chí rồi thông báo lại.",
-        "explanation": "Tránh kết luận vội nhưng thiếu phản hồi kịp thời và có thể khiến lớp hiểu rằng mọi lập luận đều được chấp nhận."
+        "text": "Ghi nhận lập luận khác đáp án mẫu, tạm chưa kết luận và hẹn đối chiếu tiêu chí sau giờ rồi phản hồi.",
+        "explanation": "Tránh phán đoán vội nhưng học sinh chưa được phản hồi kịp thời."
       },
       {
-        "text": "Mời em giải thích ngắn, đối chiếu ngay với tiêu chí và dẫn chứng, công nhận phần hợp lý hoặc chỉ ra phần thiếu.",
-        "explanation": "Minh bạch tiêu chí, tôn trọng lập luận và giúp cả lớp học cách đánh giá bằng chứng."
+        "text": "Mời học sinh nêu căn cứ ngắn, đối chiếu công khai với tiêu chí đánh giá và công nhận phần hợp lý hoặc chỉ rõ phần thiếu.",
+        "explanation": "Công khai tiêu chí, khuyến khích phản biện có chứng cứ và phản hồi ngay."
       },
       {
-        "text": "Giữ đáp án mẫu cho thống nhất, nhưng cho em trao đổi riêng sau giờ để xem xét.",
-        "explanation": "Dễ bảo đảm tiến độ nhưng đặt đáp án mẫu lên trên lập luận có căn cứ trước khi kiểm tra."
+        "text": "Giữ đáp án mẫu cho thống nhất tiến độ, cho học sinh gửi bằng chứng để xem xét điều chỉnh điểm sau tiết học.",
+        "explanation": "Giữ tiến độ nhưng có nguy cơ đề cao đáp án mẫu hơn lập luận có căn cứ."
       }
     ],
     "best": 1,
     "steps": [
-      "Nhắc lại ý học sinh để xác nhận đã hiểu.",
-      "Mời em chỉ rõ dẫn chứng hoặc lập luận.",
-      "Đối chiếu mục tiêu và tiêu chí đánh giá.",
-      "Kết luận phần hợp lý, phần cần sửa; giải thích rõ."
+      "Nhắc lại ý của học sinh để xác nhận đã hiểu đúng.",
+      "Yêu cầu chỉ ra dữ kiện hoặc dẫn chứng hỗ trợ cách hiểu.",
+      "Đối chiếu trực tiếp mục tiêu bài và tiêu chí đánh giá đã công bố.",
+      "Nêu phần hợp lý, phần cần bổ sung; sửa đánh giá nếu chứng cứ cho thấy cần sửa."
     ],
     "principles": [
       "Đánh giá dựa trên tiêu chí",
       "Tôn trọng tư duy độc lập"
     ],
     "do": [
-      "Yêu cầu căn cứ",
-      "công khai tiêu chí"
+      "Yêu cầu bằng chứng",
+      "đối chiếu tiêu chí công khai"
     ],
     "avoid": [
-      "Áp đặt đáp án",
-      "thưởng điểm theo cảm tính"
+      "Áp đặt đáp án mẫu",
+      "cho điểm theo cảm tính"
     ],
     "openQuestion": "Nếu hai cách giải thích đều có căn cứ nhưng khác nhau về trọng tâm, bạn sẽ chấm thế nào?",
-    "image": "DH04.png",
-    "source": "Cần đối chiếu giáo trình nghiệp vụ sư phạm, nội quy trường và ý kiến giảng viên",
-    "status": "Bản biên tập – cần rà soát nghiệp vụ trước khi phát hành"
+    "why": "Đánh giá dựa trên tiêu chí và bằng chứng, không chỉ dựa vào đáp án mẫu.",
+    "limit": "Nếu thiếu thời gian, có thể hẹn đối chiếu nhưng phải phản hồi sau đó.",
+    "example": "“Em chỉ ra dẫn chứng; cả lớp cùng so với tiêu chí đã thống nhất.”",
+    "image": "images/DH04.png"
   },
   {
     "id": "UX01",
@@ -395,41 +404,42 @@ const CARDS = [
     ],
     "options": [
       {
-        "text": "Nhắc lớp về thái độ tôn trọng, ghi nhận nỗ lực của em và cho phép em chọn trả lời sau hoặc nhờ bạn hỗ trợ.",
-        "explanation": "Can thiệp vào hành vi cười nhạo, bảo vệ quyền lựa chọn của em và vẫn giữ nhịp lớp."
+        "text": "Nhắc lớp về thái độ tôn trọng, ghi nhận nỗ lực của em và cho em chọn trả lời tiếp, nhận gợi ý hoặc tạm dừng.",
+        "explanation": "Can thiệp ngay vào hành vi thiếu tôn trọng, bảo vệ quyền lựa chọn và giữ nhịp học."
       },
       {
-        "text": "Yêu cầu các bạn vừa cười xin lỗi ngay để khôi phục công bằng trước lớp.",
-        "explanation": "Thể hiện yêu cầu tôn trọng nhưng việc xin lỗi công khai có thể khiến em bị chú ý thêm."
+        "text": "Yêu cầu các bạn vừa cười nói lời xin lỗi ngay, rồi động viên em trả lời thêm một lần để lấy lại tự tin.",
+        "explanation": "Có ý định khôi phục công bằng, nhưng xin lỗi công khai và yêu cầu trả lời tiếp có thể làm em bị chú ý thêm."
       },
       {
-        "text": "Chuyển ngay sang học sinh khác, sau giờ mới hỏi thăm em để tránh gây chú ý.",
-        "explanation": "Giảm chú ý trước mắt nhưng nếu không nhắc chuẩn mực lớp thì hành vi chế giễu có thể lặp lại."
+        "text": "Chuyển câu hỏi sang bạn khác để giảm chú ý, sau giờ hỏi thăm em và nhắc cả lớp về cách phản hồi tôn trọng.",
+        "explanation": "Giảm áp lực trước mắt, nhưng trì hoãn nhắc chuẩn mực khiến hành vi cười nhạo dễ bị xem nhẹ."
       }
     ],
     "best": 0,
     "steps": [
-      "Nhắc ngắn: “Lớp mình tôn trọng người đang trả lời”.",
-      "Ghi nhận điểm đúng hoặc nỗ lực của em.",
-      "Đưa gợi ý nhỏ, cho em quyền trả lời tiếp hoặc tạm dừng.",
-      "Theo dõi, trao đổi riêng nếu em còn buồn."
+      "Nói ngắn: “Lớp mình không cười nhạo khi bạn trả lời chưa đúng”.",
+      "Ghi nhận nỗ lực hoặc một ý đúng cụ thể của học sinh.",
+      "Cho em quyền chọn trả lời tiếp, nhận gợi ý hoặc tạm dừng, không ép.",
+      "Sau giờ hỏi thăm riêng và theo dõi tương tác của các bạn."
     ],
     "principles": [
       "An toàn tâm lý trong lớp học",
       "Tôn trọng nhân cách người học"
     ],
     "do": [
-      "Bảo vệ quyền được sai",
-      "phản hồi cụ thể"
+      "Nhắc chuẩn mực ngay",
+      "cho học sinh quyền tạm dừng"
     ],
     "avoid": [
-      "Chế giễu",
-      "ép trả lời ngay"
+      "Ép xin lỗi và trả lời trước lớp",
+      "bỏ qua cười nhạo"
     ],
     "openQuestion": "Nếu em nói “Em không muốn phát biểu nữa”, bạn sẽ đáp thế nào để không gây áp lực?",
-    "image": "UX01.png",
-    "source": "Cần đối chiếu giáo trình nghiệp vụ sư phạm, nội quy trường và ý kiến giảng viên",
-    "status": "Bản biên tập – cần rà soát nghiệp vụ trước khi phát hành"
+    "why": "Chặn hành vi cười nhạo ngay nhưng tránh khiến học sinh bị chú ý và ép buộc thêm.",
+    "limit": "Nếu cười nhạo kéo dài, cần xử lý riêng theo quy tắc chống bắt nạt.",
+    "example": "“Lớp mình tôn trọng khi bạn trả lời sai. Em có thể tiếp tục hoặc tạm dừng nhé.”",
+    "image": "images/UX01.png"
   },
   {
     "id": "UX02",
@@ -443,41 +453,42 @@ const CARDS = [
     ],
     "options": [
       {
-        "text": "Giải thích rằng giáo viên theo dõi toàn lớp, yêu cầu em nộp bài trước rồi sẽ kiểm tra phản ánh sau.",
-        "explanation": "Có hướng kiểm tra nhưng cách khẳng định trước khi xem dữ liệu có thể khiến em cảm thấy bị bác bỏ."
+        "text": "Giải thích giáo viên đang theo dõi việc nộp bài của cả lớp, yêu cầu em nộp trước và sẽ rà soát các trường hợp khác sau.",
+        "explanation": "Giữ tiến độ nhưng lời khẳng định trước khi kiểm tra dễ khiến học sinh thấy bị bác bỏ."
       },
       {
-        "text": "Ghi nhận thắc mắc, nhắc quy định áp dụng cho tất cả, hẹn kiểm tra danh sách và phản hồi công bằng sau hoạt động.",
-        "explanation": "Không phủ nhận cảm nhận của học sinh, giữ quy tắc và cam kết xác minh bằng bằng chứng."
+        "text": "Ghi nhận phản ánh, nhắc quy định áp dụng cho tất cả, hẹn kiểm tra danh sách và phản hồi kết quả sau hoạt động.",
+        "explanation": "Thừa nhận thắc mắc, duy trì quy định và cam kết xác minh bằng chứng."
       },
       {
-        "text": "Dành hai phút rà soát ngay danh sách nộp bài cùng lớp để chứng minh việc nhắc nhở không thiên vị.",
-        "explanation": "Minh bạch tức thời nhưng dễ biến giờ học thành cuộc đối chất và làm lộ tình trạng cá nhân."
+        "text": "Dừng hai phút để rà soát danh sách nộp bài cùng đại diện lớp, sau đó quyết định có cần điều chỉnh nhắc nhở.",
+        "explanation": "Minh bạch nhanh, nhưng có nguy cơ lộ thông tin cá nhân và biến tiết học thành đối chất."
       }
     ],
     "best": 1,
     "steps": [
-      "Nói: “Cô ghi nhận thắc mắc về sự công bằng”.",
-      "Nhắc lại quy định nộp bài áp dụng cho cả lớp.",
-      "Sau giờ, kiểm tra các trường hợp tương tự.",
-      "Nếu có thiếu nhất quán, nhận lỗi và điều chỉnh công khai ở mức phù hợp."
+      "Nói: “Cô ghi nhận thắc mắc của em về sự công bằng”.",
+      "Nhắc ngắn quy định nộp bài chung, không kết luận em cố tình chống đối.",
+      "Sau hoạt động, đối chiếu danh sách và các trường hợp tương tự.",
+      "Nếu đã nhắc thiếu nhất quán, nhận trách nhiệm và điều chỉnh cách thông báo phù hợp, không công khai dữ liệu cá nhân."
     ],
     "principles": [
       "Công bằng và minh bạch",
       "Lắng nghe tích cực"
     ],
     "do": [
-      "Kiểm tra bằng chứng",
-      "sửa sai nếu có"
+      "Xác minh danh sách",
+      "nhận trách nhiệm nếu sai"
     ],
     "avoid": [
-      "Phủ nhận cảm xúc",
-      "trả đũa học sinh"
+      "Phủ nhận phản ánh khi chưa kiểm tra",
+      "công khai dữ liệu riêng"
     ],
     "openQuestion": "Nếu kiểm tra xong thấy bạn ấy nói đúng, bạn sẽ sửa sai trước lớp như thế nào?",
-    "image": "UX02.png",
-    "source": "Cần đối chiếu giáo trình nghiệp vụ sư phạm, nội quy trường và ý kiến giảng viên",
-    "status": "Bản biên tập – cần rà soát nghiệp vụ trước khi phát hành"
+    "why": "Không phủ nhận cảm giác bất công, xác minh danh sách trước khi kết luận.",
+    "limit": "Không công bố thông tin nộp bài cá nhân của học sinh khác.",
+    "example": "“Cô ghi nhận điều em nói. Sau hoạt động cô sẽ kiểm tra và phản hồi công bằng.”",
+    "image": "images/UX02.png"
   },
   {
     "id": "UX03",
@@ -491,41 +502,42 @@ const CARDS = [
     ],
     "options": [
       {
-        "text": "Mời em ghi nhanh câu hỏi, thống nhất thời điểm giải đáp và nhắc tín hiệu xin lượt phát biểu áp dụng cho cả lớp.",
-        "explanation": "Ghi nhận nhu cầu được nói nhưng thiết lập ranh giới rõ để nhiều học sinh có cơ hội tham gia."
+        "text": "Mời em ghi lại câu hỏi, hẹn thời điểm giải đáp và nhắc quy tắc chờ lượt phát biểu áp dụng cho cả lớp.",
+        "explanation": "Giữ hứng thú hỏi nhưng đặt giới hạn rõ và công bằng cho các bạn."
       },
       {
-        "text": "Cho em nói hết các ý đang nghĩ rồi mới tiếp tục, để không làm giảm hứng thú phát biểu.",
-        "explanation": "Tôn trọng hứng thú cá nhân song có thể khuyến khích chen ngang và giảm thời gian của bạn khác."
+        "text": "Cho em trình bày tối đa một phút rồi mời các bạn khác bổ sung, nhằm giữ hứng thú nhưng giới hạn thời gian.",
+        "explanation": "Tôn trọng tiếng nói học sinh, nhưng dễ củng cố hành vi chen ngang nếu không có quy tắc nhất quán."
       },
       {
-        "text": "Giao em vai trò tổng hợp câu hỏi của lớp trong hoạt động, sau đó giáo viên trả lời cuối tiết.",
-        "explanation": "Chuyển năng lượng thành nhiệm vụ hữu ích nhưng có thể vô tình thưởng cho hành vi chen ngang nếu không nêu quy tắc."
+        "text": "Giao em tổng hợp câu hỏi của lớp, đồng thời nhắc rõ quy tắc giơ tay và phân phối lượt phát biểu.",
+        "explanation": "Biến năng lượng thành nhiệm vụ tích cực, nhưng phải tránh vô tình thưởng cho hành vi ngắt lời."
       }
     ],
     "best": 0,
     "steps": [
-      "Ghi nhận: “Cô thấy em có nhiều điều muốn hỏi”.",
-      "Nêu quy tắc giơ tay và chờ được mời.",
-      "Dành một khoảng hỏi đáp ngắn, ghi câu hỏi ngoài chủ đề.",
-      "Khen khi em chờ lượt; trao đổi riêng nếu tiếp diễn."
+      "Ghi nhận: “Cô thấy em có nhiều câu hỏi muốn chia sẻ”.",
+      "Nhắc quy tắc giơ tay, chờ lượt và tôn trọng thời gian của bạn.",
+      "Mời em ghi câu hỏi ngoài chủ đề vào giấy hoặc khu vực câu hỏi chờ.",
+      "Dành thời điểm trả lời; khen khi em chờ lượt và trao đổi riêng nếu vẫn lặp lại."
     ],
     "principles": [
       "Giao tiếp tôn trọng",
       "Bảo đảm cơ hội tham gia bình đẳng"
     ],
     "do": [
-      "Đặt lượt phát biểu",
-      "ghi nhận câu hỏi"
+      "Phân lượt phát biểu",
+      "lưu câu hỏi để trả lời"
     ],
     "avoid": [
-      "Cấm phát biểu",
+      "Cấm học sinh phát biểu",
       "để chen ngang kéo dài"
     ],
     "openQuestion": "Nếu em tiếp tục chen ngang sau khi đã thống nhất quy tắc, bạn sẽ điều chỉnh gì?",
-    "image": "UX03.png",
-    "source": "Cần đối chiếu giáo trình nghiệp vụ sư phạm, nội quy trường và ý kiến giảng viên",
-    "status": "Bản biên tập – cần rà soát nghiệp vụ trước khi phát hành"
+    "why": "Giữ quyền hỏi và bảo đảm cơ hội phát biểu bình đẳng bằng quy tắc rõ ràng.",
+    "limit": "Nếu câu hỏi liên quan trực tiếp nhiệm vụ, có thể giải đáp ngắn ngay.",
+    "example": "“Em ghi lại câu hỏi giúp cô; phần hỏi đáp cô sẽ mời em trước.”",
+    "image": "images/UX03.png"
   },
   {
     "id": "UX04",
@@ -539,40 +551,41 @@ const CARDS = [
     ],
     "options": [
       {
-        "text": "Mời em ở lại thêm vài phút, giải thích rằng giáo viên cần hiểu rõ để giúp em.",
-        "explanation": "Có thiện chí nhưng thúc ép chia sẻ khi em chưa sẵn sàng có thể làm giảm lòng tin."
+        "text": "Mời em ở lại thêm ít phút, giải thích rằng giáo viên muốn hiểu rõ để giúp, nhưng cho phép em dừng trao đổi bất cứ lúc nào.",
+        "explanation": "Thể hiện quan tâm, nhưng mời ở lại có thể tạo áp lực dù có quyền dừng."
       },
       {
-        "text": "Tôn trọng lời từ chối, nói rõ em có thể tìm gặp khi sẵn sàng; quan sát và trao đổi với đầu mối hỗ trợ nếu xuất hiện dấu hiệu nguy cơ.",
-        "explanation": "Tôn trọng quyền tự quyết, duy trì kênh hỗ trợ và xác định ngưỡng cần chuyển tuyến khi có nguy cơ."
+        "text": "Tôn trọng việc em chưa muốn kể, nêu kênh hỗ trợ sẵn có; quan sát và báo đầu mối phù hợp nếu xuất hiện dấu hiệu nguy cơ.",
+        "explanation": "Tôn trọng quyền riêng tư, duy trì hỗ trợ và có ngưỡng chuyển tuyến khi xuất hiện nguy cơ."
       },
       {
-        "text": "Đề nghị em viết điều đang lo ra giấy rồi nộp kín, không cần nói trực tiếp.",
-        "explanation": "Cho thêm kênh biểu đạt nhưng vẫn tạo áp lực phải tiết lộ và cần làm rõ cách bảo mật thông tin."
+        "text": "Đề nghị em có thể viết điều muốn chia sẻ vào giấy hoặc tin nhắn riêng nếu thấy dễ hơn, không yêu cầu phải nộp.",
+        "explanation": "Mở thêm kênh giao tiếp hữu ích nếu hoàn toàn tự nguyện và bảo đảm riêng tư."
       }
     ],
     "best": 1,
     "steps": [
-      "Nói: “Cô tôn trọng nếu em chưa muốn chia sẻ”.",
-      "Cho em biết thời điểm và người có thể tìm đến khi cần.",
-      "Quan sát thay đổi trong học tập, quan hệ bạn bè.",
-      "Nếu xuất hiện dấu hiệu mất an toàn, báo đầu mối hỗ trợ theo quy trình."
+      "Nói: “Cô tôn trọng nếu em chưa muốn chia sẻ lúc này”.",
+      "Nêu rõ người, thời điểm hoặc kênh em có thể tìm đến khi sẵn sàng.",
+      "Quan sát kín đáo thay đổi đáng kể; không suy đoán hay lan truyền chuyện riêng.",
+      "Nếu có dấu hiệu nguy cơ mất an toàn, liên hệ đầu mối bảo vệ học sinh theo quy trình và chỉ chia sẻ thông tin cần thiết."
     ],
     "principles": [
       "Tôn trọng quyền riêng tư",
       "Bảo vệ và hỗ trợ người học"
     ],
     "do": [
-      "Lắng nghe khi em sẵn sàng",
+      "Mở kênh hỗ trợ tự nguyện",
       "theo dõi kín đáo"
     ],
     "avoid": [
       "Ép kể chuyện",
-      "hứa bí mật tuyệt đối"
+      "hứa giữ bí mật tuyệt đối khi có nguy cơ"
     ],
     "openQuestion": "Nếu hôm sau xuất hiện dấu hiệu em không an toàn, bạn sẽ liên hệ ai và chia sẻ thông tin đến mức nào?",
-    "image": "UX04.png",
-    "source": "Cần đối chiếu giáo trình nghiệp vụ sư phạm, nội quy trường và ý kiến giảng viên",
-    "status": "Bản biên tập – cần rà soát nghiệp vụ trước khi phát hành"
+    "why": "Tôn trọng lời từ chối nhưng không bỏ mặc học sinh, có ngưỡng chuyển hỗ trợ khi có nguy cơ.",
+    "limit": "Nếu có nguy cơ trực tiếp, cần kích hoạt quy trình bảo vệ học sinh, không chờ em tự chia sẻ.",
+    "example": "“Cô tôn trọng nếu em chưa muốn nói. Khi cần, em có thể gặp cô hoặc người hỗ trợ của trường.”",
+    "image": "images/UX04.png"
   }
 ];
