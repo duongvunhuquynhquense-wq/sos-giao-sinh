@@ -394,7 +394,7 @@ const CARDS = [
   },
   {
     "id": "UX01",
-    "group": "Giao tiếp và ứng xử sư phạm",
+    "group": "Ứng xử sư phạm",
     "title": "Bị bạn cười khi trả lời sai",
     "description": "Một học sinh vừa trả lời sai thì vài bạn bật cười. Em đỏ mặt, cúi xuống và từ chối trả lời tiếp. Giáo viên nhận thấy em thường ít phát biểu, nhưng nếu dừng bài quá lâu thì cả lớp sẽ chú ý nhiều hơn đến em. Giáo viên cần bảo vệ sự an toàn tâm lý và tiếp tục hoạt động học tập.",
     "keywords": [
@@ -443,7 +443,7 @@ const CARDS = [
   },
   {
     "id": "UX02",
-    "group": "Giao tiếp và ứng xử sư phạm",
+    "group": "Ứng xử sư phạm",
     "title": "Phản ứng vì cho rằng giáo viên thiên vị",
     "description": "Khi giáo viên nhắc một học sinh chưa nộp bài, em phản ứng: “Bạn khác cũng nộp muộn mà cô chỉ nhắc em!”. Hai bạn bên cạnh gật đầu đồng tình. Giáo viên chưa kiểm tra lại danh sách nộp bài, nhưng cần giữ quy định chung và tránh tranh luận cá nhân trước lớp. Sự việc xảy ra ngay trước lúc bắt đầu hoạt động mới.",
     "keywords": [
@@ -492,7 +492,7 @@ const CARDS = [
   },
   {
     "id": "UX03",
-    "group": "Giao tiếp và ứng xử sư phạm",
+    "group": "Ứng xử sư phạm",
     "title": "Chen ngang liên tục để phát biểu",
     "description": "Trong lúc giáo viên giải thích nhiệm vụ, một học sinh liên tục chen ngang bằng những câu hỏi chưa liên quan. Khi được nhắc chờ lượt, em nói: “Em chỉ muốn phát biểu!”. Một số bạn khác cũng bắt đầu nói theo khiến hướng dẫn bị đứt đoạn. Giáo viên muốn giữ sự chủ động của em nhưng phải bảo đảm cơ hội tham gia cho cả lớp.",
     "keywords": [
@@ -541,7 +541,7 @@ const CARDS = [
   },
   {
     "id": "UX04",
-    "group": "Giao tiếp và ứng xử sư phạm",
+    "group": "Ứng xử sư phạm",
     "title": "Thu mình và từ chối chia sẻ",
     "description": "Trong hai tuần, một học sinh ít tương tác và thường ngồi một mình. Sau giờ học, giáo viên hỏi thăm, em đáp: “Em không muốn kể đâu ạ” rồi chuẩn bị rời đi. Chưa có dấu hiệu nguy hiểm trực tiếp, nhưng giáo viên lo em đang gặp khó khăn. Giáo viên cần tôn trọng quyền riêng tư mà vẫn duy trì cơ hội hỗ trợ.",
     "keywords": [
