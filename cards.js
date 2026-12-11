@@ -47,7 +47,7 @@ const CARDS = [
     "why": "Giữ nhịp học, không suy đoán ý định học sinh và có bước xác minh sau phần hướng dẫn.",
     "limit": "Nếu học sinh cần trợ giúp khẩn cấp về bài, giáo viên có thể hỗ trợ ngắn ngay lúc đó.",
     "example": "“Cô ghi nhận em đang hỏi bài; hai em theo dõi phần này, cô sẽ nghe câu hỏi ngay sau đó.”",
-    "image": "images/QL01.png"
+    "image": "QL01.png"
   },
   {
     "id": "QL02",
@@ -96,7 +96,7 @@ const CARDS = [
     "why": "Bảo đảm quy tắc chung đồng thời đáp ứng nhu cầu giải thích thuật ngữ của nhiều học sinh.",
     "limit": "Phải kiểm tra nội quy cụ thể; không tự ý giữ hay xem điện thoại.",
     "example": "“Em cất điện thoại giúp cô. Thuật ngữ nào khiến em khó hiểu để cô giải thích cho lớp?”",
-    "image": "images/QL02.png"
+    "image": "QL02.png"
   },
   {
     "id": "QL03",
@@ -145,7 +145,7 @@ const CARDS = [
     "why": "Giải quyết sự thiếu rõ ràng về vai trò và đầu ra thay vì chỉ yêu cầu lớp im lặng.",
     "limit": "Nếu mất an toàn khi di chuyển bàn ghế, ưu tiên ổn định an toàn trước.",
     "example": "“Mỗi nhóm cần một ý kiến chung; một bạn ghi, một bạn trình bày, còn tám phút.”",
-    "image": "images/QL03.png"
+    "image": "QL03.png"
   },
   {
     "id": "QL04",
@@ -194,7 +194,7 @@ const CARDS = [
     "why": "Không làm gián đoạn cả lớp và không suy đoán nguyên nhân đến muộn.",
     "limit": "Thời gian làm bù, điều kiện dự kiểm tra phải theo quy chế hiện hành.",
     "example": "“Em vào chỗ và bắt đầu làm bài; sau giờ cô sẽ trao đổi về việc đến muộn.”",
-    "image": "images/QL04.png"
+    "image": "QL04.png"
   },
   {
     "id": "DH01",
@@ -243,7 +243,7 @@ const CARDS = [
     "why": "Trung thực về giới hạn kiến thức và tạo cam kết kiểm chứng có thể thực hiện.",
     "limit": "Nếu câu hỏi ảnh hưởng trực tiếp tới an toàn, cần xác minh ngay thay vì trì hoãn.",
     "example": "“Phần này cô chưa có nguồn đủ chắc; cô sẽ kiểm tra và trả lời vào tiết sau.”",
-    "image": "images/DH01.png"
+    "image": "DH01.png"
   },
   {
     "id": "DH02",
@@ -292,7 +292,7 @@ const CARDS = [
     "why": "Có bằng chứng hơn nửa lớp hiểu sai, nên phải sửa hiểu nhầm và kiểm tra lại ngay.",
     "limit": "Nếu sai sót bắt nguồn từ đề hoặc cách giảng, giáo viên cần thừa nhận và điều chỉnh.",
     "example": "“Nhiều bạn đang nhầm điểm này. Mình thử đối chiếu hai ví dụ và trả lời lại nhé.”",
-    "image": "images/DH02.png"
+    "image": "DH02.png"
   },
   {
     "id": "DH03",
@@ -341,7 +341,7 @@ const CARDS = [
     "why": "Điều chỉnh mức tham gia của từng thành viên ngay trong hoạt động hiện tại.",
     "limit": "Không giả định người ít nói là lười; cần hỏi và giao việc vừa sức.",
     "example": "“Mỗi bạn phụ trách một ý; trước khi nộp, từng bạn giải thích phần của mình.”",
-    "image": "images/DH03.png"
+    "image": "DH03.png"
   },
   {
     "id": "DH04",
@@ -390,7 +390,7 @@ const CARDS = [
     "why": "Đánh giá dựa trên tiêu chí và bằng chứng, không chỉ dựa vào đáp án mẫu.",
     "limit": "Nếu thiếu thời gian, có thể hẹn đối chiếu nhưng phải phản hồi sau đó.",
     "example": "“Em chỉ ra dẫn chứng; cả lớp cùng so với tiêu chí đã thống nhất.”",
-    "image": "images/DH04.png"
+    "image": "DH04.png"
   },
   {
     "id": "UX01",
@@ -439,7 +439,7 @@ const CARDS = [
     "why": "Chặn hành vi cười nhạo ngay nhưng tránh khiến học sinh bị chú ý và ép buộc thêm.",
     "limit": "Nếu cười nhạo kéo dài, cần xử lý riêng theo quy tắc chống bắt nạt.",
     "example": "“Lớp mình tôn trọng khi bạn trả lời sai. Em có thể tiếp tục hoặc tạm dừng nhé.”",
-    "image": "images/UX01.png"
+    "image": "UX01.png"
   },
   {
     "id": "UX02",
@@ -488,7 +488,7 @@ const CARDS = [
     "why": "Không phủ nhận cảm giác bất công, xác minh danh sách trước khi kết luận.",
     "limit": "Không công bố thông tin nộp bài cá nhân của học sinh khác.",
     "example": "“Cô ghi nhận điều em nói. Sau hoạt động cô sẽ kiểm tra và phản hồi công bằng.”",
-    "image": "images/UX02.png"
+    "image": "UX02.png"
   },
   {
     "id": "UX03",
@@ -537,7 +537,7 @@ const CARDS = [
     "why": "Giữ quyền hỏi và bảo đảm cơ hội phát biểu bình đẳng bằng quy tắc rõ ràng.",
     "limit": "Nếu câu hỏi liên quan trực tiếp nhiệm vụ, có thể giải đáp ngắn ngay.",
     "example": "“Em ghi lại câu hỏi giúp cô; phần hỏi đáp cô sẽ mời em trước.”",
-    "image": "images/UX03.png"
+    "image": "UX03.png"
   },
   {
     "id": "UX04",
@@ -586,6 +586,6 @@ const CARDS = [
     "why": "Tôn trọng lời từ chối nhưng không bỏ mặc học sinh, có ngưỡng chuyển hỗ trợ khi có nguy cơ.",
     "limit": "Nếu có nguy cơ trực tiếp, cần kích hoạt quy trình bảo vệ học sinh, không chờ em tự chia sẻ.",
     "example": "“Cô tôn trọng nếu em chưa muốn nói. Khi cần, em có thể gặp cô hoặc người hỗ trợ của trường.”",
-    "image": "images/UX04.png"
+    "image": "UX04.png"
   }
 ];
